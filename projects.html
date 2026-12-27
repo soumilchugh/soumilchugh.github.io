@@ -1,7 +1,7 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
-  <title>Soumil Chugh - Work & Research</title>
+  <title>Soumil Chugh - Work &amp; Research</title>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Selected AI agent, healthcare ML, computer vision, publication, and patent-backed work by Soumil Chugh.">
@@ -265,6 +265,12 @@
     @media(max-width:420px){.nav-brand{font-size:0}.nav-menu{margin-left:auto;gap:.65rem}.hero h1{font-size:clamp(2.65rem,13vw,3.3rem);line-height:1;overflow-wrap:break-word}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.project-card{transition:none}}
   </style>
+  <style>
+    :root{--bg-primary:#f8faf9;--bg-secondary:#eff3f1;--bg-card:#fff;--bg-navbar:rgba(248,250,249,.96);--text-primary:#20312f;--text-secondary:#4c5d59;--text-muted:#667671;--primary:#a34834;--primary-dark:#823a2c;--accent:#16695e;--accent-soft:#e7f1ec;--paper:#655685;--patent:#946020;--private:#596c64;--border:#d7e1dc;--shadow-sm:none;--shadow-md:0 8px 24px rgba(30,49,45,.06)}
+    [data-theme=dark]{--bg-primary:#17211e;--bg-secondary:#1d2b26;--bg-card:#22322c;--bg-navbar:rgba(23,33,30,.96);--text-primary:#edf3f0;--text-secondary:#b8c8c1;--text-muted:#9aaca3;--primary:#e8a58d;--primary-dark:#f0baa7;--accent:#8cd1bb;--accent-soft:#2a4238;--paper:#c1acd3;--patent:#d1b17b;--private:#b4c5ba;--border:#3b5148;--shadow-sm:none;--shadow-md:0 8px 24px rgba(0,0,0,.12)}
+    .hero{padding:120px 0 64px;background:#203530}.hero:before{display:none}.hero h1{font-size:clamp(2.5rem,4.5vw,4rem);line-height:1.1;letter-spacing:0}.hero-stats{border-radius:6px}.jump-link,.badge{border-radius:4px}.section{padding:72px 0}.section-header h2{font-size:clamp(2rem,3vw,3rem);line-height:1.16;letter-spacing:0}.project-card,.evidence-item{border-radius:6px;box-shadow:none;transition:none}.project-card:hover{transform:none;box-shadow:none;border-color:var(--accent)}.project-card:before,.project-visual{display:none}.project-card.featured{grid-template-columns:1fr}.project-card h3{letter-spacing:0}.project-link{border-radius:6px}
+    @media(max-width:820px){.hero{padding:110px 0 56px}.section{padding:56px 0}}
+  </style>
 </head>
 <body>
   <nav class="navbar">
@@ -328,15 +334,21 @@
           </article>
 
           <article class="project-card">
-            <div class="project-meta"><span class="badge private">Private project</span><span class="badge">AI education</span><span class="badge">Learning tools</span></div>
-            <h3>ByteMentor</h3>
-            <p>An AI education platform focused on personalized technical learning support, structured practice, and mentor-style guidance for programming concepts.</p>
+            <div class="project-meta"><span class="badge evidence">Company work</span><span class="badge">Enterprise AI</span><span class="badge">Agents</span></div>
+            <h3><a href="https://www.getkanu.com/" target="_blank" rel="noopener">Enterprise AI workflows at Kanu AI ↗</a></h3>
+            <p>As part of Kanu AI's technical team, working on agent systems that connect organizational data and tools to repeatable workflows. The platform delivers finished outputs while keeping people involved in key decisions.</p>
           </article>
 
           <article class="project-card">
             <div class="project-meta"><span class="badge evidence">Company work</span><span class="badge">Full stack</span><span class="badge">Agent infrastructure</span><span class="badge">Multimodal AI</span></div>
             <h3><a href="https://www.kyoso.com/" target="_blank" rel="noopener">AI Agent Platform for Creative Workflows at Kyoso ↗</a></h3>
-            <p>At Kyoso, built and advanced a full-stack production platform for autonomous creative work. Worked across the agent runtime, backend services, tool execution, state and context, brand data, canvas behavior, and product-facing multimodal workflows, with a focus on orchestration, subagents, custom models, memory, reliability, latency, personalization, and cost.</p>
+            <p>At Kyoso, built a production platform for brand-aware creative work across the agent runtime, backend services, multimodal tools, context and memory, and product workflows. Focused on orchestration, evaluation, reliability, latency, and cost.</p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta"><span class="badge private">Private project</span><span class="badge">AI education</span><span class="badge">Learning tools</span></div>
+            <h3>ByteMentor</h3>
+            <p>An AI education platform focused on personalized technical learning support, structured practice, and mentor-style guidance for programming concepts.</p>
           </article>
 
           <article class="project-card">
@@ -449,7 +461,7 @@
   <script>
     const themeToggle = document.getElementById('theme-toggle');
     const themeIcon = themeToggle.querySelector('i');
-    const currentTheme = localStorage.getItem('theme') || 'dark';
+    const currentTheme = localStorage.getItem('theme') || 'light';
     document.documentElement.setAttribute('data-theme', currentTheme);
     updateThemeIcon(currentTheme);
 

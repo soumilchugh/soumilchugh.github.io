@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -33,6 +33,10 @@ nav{position:fixed;inset:0 0 auto;z-index:100;background:var(--nav);backdrop-fil
 @media(max-width:950px){.layout{grid-template-columns:1fr;gap:45px}.toc{position:relative;top:0;padding:1rem;background:var(--surface);border:1px solid var(--line);border-radius:14px}.toc a{display:inline-block;margin:.25rem}.cta-grid{align-items:start;flex-direction:column}.hybrid{grid-template-columns:repeat(3,1fr)}.hybrid .arrow{transform:rotate(90deg)}.hybrid .fuse,.hybrid .rank{grid-column:1/-1}.maintenance{grid-template-columns:1fr}.maintenance .arrow{transform:rotate(90deg)}}
 @media(max-width:680px){.wrap{width:calc(100% - 28px)}.graph-wrap{padding:.5rem}.graph-svg{min-width:0;width:100%;height:auto}.nav-links a:not(.essential){display:none}.brand span:last-child{display:none}.hero{padding:125px 0 70px}.layout{padding:64px 0 90px}.article section{margin-bottom:4.5rem}.meta span+span:before{display:none}.meta{display:grid}.two-speed{grid-template-columns:1fr}.inputs{grid-template-columns:1fr 1fr}.lane:before{display:none}.lane{grid-template-columns:1fr}.hybrid{grid-template-columns:1fr}.hybrid .fuse,.hybrid .rank{grid-column:auto}.route-path,.citation-chain,.time-eval{grid-template-columns:1fr}.time-eval .arrow{transform:rotate(90deg)}.eval-grid{grid-template-columns:1fr}.route-node:not(:last-child):after,.cite-node:not(:last-child):after{right:auto;bottom:-.45rem;transform:rotate(90deg)}.control-grid{grid-template-columns:1fr}.footer{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.progress{display:none}}
+:root{--ink:#20312f;--copy:#4c5d59;--muted:#667671;--paper:#f8faf9;--surface:#eff3f1;--card:#fff;--line:#d7e1dc;--accent:#a34834;--nav:rgba(248,250,249,.96);--shadow:0 8px 24px rgba(30,49,45,.06)}
+[data-theme=dark]{--ink:#edf3f0;--copy:#b8c8c1;--muted:#9aaca3;--paper:#17211e;--surface:#1d2b26;--card:#22322c;--line:#3b5148;--accent:#e8a58d;--nav:rgba(23,33,30,.96);--shadow:0 8px 24px rgba(0,0,0,.12)}
+.hero{padding:120px 0 64px;background:#203530}.hero:before,.progress{display:none}.hero h1{font-size:clamp(2.5rem,4.5vw,4.2rem);line-height:1.1;letter-spacing:0}.mono{letter-spacing:0}.mark{border-radius:6px}.callout{box-shadow:none}.btn:hover{transform:none}
+@media(max-width:600px){.hero{padding:110px 0 56px}}
 </style>
 </head>
 <body>
@@ -232,7 +236,7 @@ nav{position:fixed;inset:0 0 auto;z-index:100;background:var(--nav);backdrop-fil
 <script>
 const root=document.documentElement;
 const theme=document.getElementById('theme');
-const saved=localStorage.getItem('theme')||'dark';
+const saved=localStorage.getItem('theme')||'light';
 root.setAttribute('data-theme',saved);
 theme.addEventListener('click',()=>{const next=root.getAttribute('data-theme')==='dark'?'light':'dark';root.setAttribute('data-theme',next);localStorage.setItem('theme',next)});
 const updateProgress=()=>{const max=document.documentElement.scrollHeight-innerHeight;root.style.setProperty('--progress',max?Math.min(100,scrollY/max*100)+'%':'0%')};
